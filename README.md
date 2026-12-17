@@ -207,7 +207,7 @@ Honest about what this v0.5 does **not** do — flagged so a reviewer doesn't wa
 
 Built by **Karim Ouriachi** — Senior AI Product Manager, Payments & Risk. 15+ years across payments, POS, and merchant operations in 23 markets.
 
-This simulator is the practical companion to a LinkedIn series on network tokenization economics from the merchant side. For read-only access, reach out on LinkedIn.
+This simulator is the practical companion to a LinkedIn series on network tokenization economics from the merchant side. For exchange, reach out on LinkedIn.
 
 ---
 
